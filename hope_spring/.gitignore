@@ -1,0 +1,25 @@
+# Ignore ALL node_modules folders anywhere
+**/node_modules/
+
+# Yarn / PnP
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production builds
+build/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS junk
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
